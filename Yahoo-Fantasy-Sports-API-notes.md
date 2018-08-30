@@ -9,3 +9,7 @@ https://developer.yahoo.com/fantasysports/guide/
 https://developer.yahoo.com/fantasysports/guide/team-resource.html#team-resource-samples
 
 https://developer.yahoo.com/fantasysports/guide/player-resource.html#player-resource-desc
+
+
+#### Doing actual transactions: 
+https://developer.yahoo.com/fantasysports/guide/transaction-resource.html#transaction-resource-PUT
