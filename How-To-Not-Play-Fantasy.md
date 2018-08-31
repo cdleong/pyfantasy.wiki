@@ -6,6 +6,7 @@ I'm trying to "Not Play Fantasy Sports". That means I need to get the computer t
 ## Is it worth it to do this
 ![(Answer: No way in heck. But it's fun)](https://imgs.xkcd.com/comics/is_it_worth_the_time.png)
 (from https://xkcd.com/1205/)
+No, probably not
 
 
 
