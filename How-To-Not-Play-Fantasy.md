@@ -1,8 +1,15 @@
 # Not Playing Fantasy Sports, for Programmers
-To "Not Play Fantasy Sports", I need to get the computer to do the work for me. To do that, I need to first understand How To Play Fantasy Sports. We'll start with the NFL. 
+## What's up?
+I'm trying to "Not Play Fantasy Sports". That means I need to get the computer to do the work for me. To do that, I need to first understand How To Play Fantasy Sports. We'll start with the NFL. 
 
+
+## Is it worth it to do this
 ![(Answer: No way in heck. But it's fun)](https://imgs.xkcd.com/comics/is_it_worth_the_time.png)
 (from https://xkcd.com/1205/)
+
+
+
+
 
 # Basic Outline of a Fantasy League
 The basic phases of a fantasy league are: 
