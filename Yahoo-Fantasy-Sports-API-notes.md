@@ -16,9 +16,18 @@ https://developer.yahoo.com/fantasysports/guide/transaction-resource.html#transa
 
 #### Some queries
 ```
-    query = "game/nfl/players" # get all the players
-    query = "game/nfl/players/draft_analysis" # get all the players, with draft analysis
-    query = "game/nfl/players/percent_owned" # get all the players, with percent_owned
-    query = "game/nfl/players;out=draft_analysis,percent_owned" # get all the players, with percent_owned
-    query = "game/nfl/players;out=draft_analysis,percent_owned;position=QB;count=25;start=50" # QBs, starting with number 50
+    # get all the players
+    query = "game/nfl/players" 
+
+    # get all the players, with draft analysis
+    query = "game/nfl/players/draft_analysis" 
+
+    # get all the players, with percent_owned
+    query = "game/nfl/players/percent_owned" 
+
+    # get all the players, with percent_owned AND draft analysis
+    query = "game/nfl/players;out=draft_analysis,percent_owned" 
+
+    # QBs, starting with number 50
+    query = "game/nfl/players;out=draft_analysis,percent_owned;position=QB;count=25;start=50" 
 ```
