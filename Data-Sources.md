@@ -14,3 +14,8 @@ JSON version https://fantasyfootballcalculator.com/api/v1/adp/standard?teams=14&
 # Yahoo Fantasy Sports
 https://developer.yahoo.com/fantasysports/
 API: https://developer.yahoo.com/fantasysports/guide/
+
+
+# Rotowire
+Yahoo seems to get its data from here actually. 
+https://www.rotowire.com/football/adp.php?scoring=Standard
