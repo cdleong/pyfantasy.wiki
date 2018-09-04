@@ -2,6 +2,12 @@
 API: https://www.programmableweb.com/api/fantasydata-nfl
 Costs money!
 
+# Fantasy Wizard
+https://draftwizard.fantasypros.com/football/adp/mock-drafts/overall/default-std-14-teams
+Looks like it wouldn't be that hard to scrape the ADP table. 
+
+Projections here: https://www.fantasypros.com/nfl/projections/qb.php?week=draft
+
 # Pro Football Reference: 
 Example: https://www.pro-football-reference.com/years/2017/fantasy.htm
 Contains data for various years
