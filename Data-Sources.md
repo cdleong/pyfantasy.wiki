@@ -6,6 +6,8 @@ Costs money!
 https://draftwizard.fantasypros.com/football/adp/mock-drafts/overall/default-std-14-teams
 Looks like it wouldn't be that hard to scrape the ADP table. 
 
+Also https://www.fantasypros.com/nfl/adp/overall.php has an option to download the data manually, though it requires registration.
+
 Projections here: https://www.fantasypros.com/nfl/projections/qb.php?week=draft
 
 # Pro Football Reference: 
