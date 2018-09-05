@@ -3,6 +3,7 @@ https://toolbox.google.com/datasetsearch/search?query=fantasy%20football
 
 # Kaggle Pro Football Players dataset
 https://www.kaggle.com/zynicide/nfl-football-player-stats
+Scraper code: https://github.com/zackthoutt/nfl-player-stats
 
 
 # Fantasy Data
