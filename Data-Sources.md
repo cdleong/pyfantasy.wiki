@@ -1,3 +1,10 @@
+# Meta: Google Dataset Search
+https://toolbox.google.com/datasetsearch/search?query=fantasy%20football
+
+# Kaggle Pro Football Players dataset
+https://www.kaggle.com/zynicide/nfl-football-player-stats
+
+
 # Fantasy Data
 API: https://www.programmableweb.com/api/fantasydata-nfl
 Costs money!
