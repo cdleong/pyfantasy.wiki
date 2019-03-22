@@ -1,3 +1,6 @@
+### [Teaching an AI to Draft Magic: the Gathering](https://towardsdatascience.com/teaching-an-ai-to-draft-magic-the-gathering-ba38b6a3d1f3)
+* If it can draft that, can it draft players?
+
 ### [Using the latest advancements in deep learning to predict stock price movements](https://towardsdatascience.com/aifortrading-2edd6fac689d) 
 This article is interesting because of the different techniques they use: 
 * Sentiment analysis using BERT
